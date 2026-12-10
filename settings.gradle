@@ -15,5 +15,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "DXN Keyboard"
-include  :app 
+include  ':app '
 
